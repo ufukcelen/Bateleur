@@ -26,7 +26,7 @@ def health_check():
             "use_local_db": Config.USE_LOCAL_DB
         },
         "description": "YouTube, Instagram & TikTok Moderasyon ve Siber Delil Takip Sistemi",
-        "version": "v0.0.6"
+        "version": "v0.0.7"
     }), 200
 
 @app.route("/cron", methods=["GET", "POST"])

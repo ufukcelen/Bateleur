@@ -318,6 +318,11 @@ def run_moderation_cycle(is_manual: bool = False, target_chat_id: Any = None) ->
         "processed_comments": len(new_comments),
         "offensive_count": offensive_count
     }
+    # Render sunucusunu canlı tut
+    try:
+        requests.get("https://bateleur-gk12.onrender.com/healthz", timeout=5)
+    except Exception:
+        pass
     print(f"🏁 Döngü tamamlandı. Yeni İncelenen: {len(new_comments)}, Hakaret: {offensive_count}")
     return summary
 
